@@ -15,7 +15,7 @@
 ---
 ### 👨‍💻 About me
 I'm a Data Platform Engineer from Norway
-- 🔭 I build data platforms in Azure/GCP using Databricks/Snowflake/BigQuery, dbt, Azure DevOps/Github Actions, ADF and Terraform/Terragrunt
+- 🔭 I build data platforms in GCP/Azure using Databricks/Snowflake/BigQuery, dbt, dlt(-saga), Airflow, Azure DevOps/Github Actions and Terraform/Terragrunt
 - ⚡ Co-founder of [Glitni](https://glitni.no)
 - 💬 Ask me about data platforms, beer, F1 and football (soccer)
 
