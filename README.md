@@ -39,6 +39,8 @@ I'm a Data Platform Engineer from Norway
 ### 🌱 Open Source contributions
 - [dlt-saga](https://github.com/Glitni/dlt-saga): Config-driven data ingestion and SCD2 historization framework built on dlt
 - [dbtwiz](https://github.com/amedia/dbtwiz): CLI helper tool for dbt in GCP using BigQuery
+- elementary-data/elementary: [fix: normalize source freshness statuses case-insensitively (dbt v2 writes Pass)](https://github.com/elementary-data/elementary/pull/2403)
+- elementary-data/dbt-data-reliability: [fix: store source freshness age for dbt v2 results](https://github.com/elementary-data/dbt-data-reliability/pull/1099)
 - vscode-dbt-power-user: [feat: add command to run apply defer config](https://github.com/AltimateAI/vscode-dbt-power-user/pull/1612)
 - dbt-spark: [Not dropping table for incremental full refresh with delta #287](https://github.com/dbt-labs/dbt-spark/pull/287)
 - dbt-spark: [Corrected definition for set full_refresh_mode #262](https://github.com/dbt-labs/dbt-spark/pull/262)
